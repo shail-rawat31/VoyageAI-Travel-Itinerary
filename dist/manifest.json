@@ -1,0 +1,22 @@
+{
+  "short_name": "VoyageAI",
+  "name": "VoyageAI – Smart Travel Itinerary Builder",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/192/globe.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/globe.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Premium SaaS Travel Planner featuring drag-and-drop days, budget trackers, and AI recommendations."
+}
